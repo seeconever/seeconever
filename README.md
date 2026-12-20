@@ -3,10 +3,7 @@
 <p align="center">I research AI agents and build with them: anime shorts where every frame is rendered by code,<br>a browser battle royale, and open-source lists that replace paid tools.</p>
 
 <p align="center">
-  <a href="https://x.com/seeconvm">x.com/seeconvm</a> &nbsp;·&nbsp;
-  <a href="https://seeconever.github.io/skyfray/">play skyfray</a> &nbsp;·&nbsp;
-  <a href="https://x.com/seeconvm/articles">articles</a> &nbsp;·&nbsp;
-  New York
+  <a href="https://x.com/seeconvm"><img src="assets/x-seeconvm.svg" height="40" alt="@seeconvm on X"></a>&nbsp;&nbsp;<a href="https://x.com/0xnicc0"><img src="assets/x-0xnicc0.svg" height="40" alt="@0xnicc0 on X"></a>
 </p>
 
 <p align="center">
@@ -24,6 +21,5 @@
 </p>
 
 <p align="center">
-  <a href="https://x.com/seeconvm"><img src="assets/follow.svg" height="40" alt="Follow @seeconvm on X"></a><br>
-  <sub>† 333</sub>
+  <a href="https://x.com/seeconvm"><img src="assets/follow.svg" height="40" alt="Follow @seeconvm on X"></a>
 </p>
