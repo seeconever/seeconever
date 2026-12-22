@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/seeconever/one-light-bulb"><img src="assets/tile-lightbulb.svg" width="100%" alt="One Light Bulb: a 20-second film about 272 Clawds and one bill, every frame rendered by code."></a><br>
   <a href="https://github.com/seeconever/still-life"><img src="assets/tile-stilllife.svg" width="100%" alt="Still Life: an 18-second film about a hungry painting, every frame rendered by code."></a><br>
   <a href="https://github.com/seeconever/megaclawd"><img src="assets/tile-megaclawd.svg" width="50%" alt="MEGA CLAWD: an 82-second anime short where every frame is rendered by code."></a><a href="https://github.com/seeconever/byebye"><img src="assets/tile-byebye.svg" width="50%" alt="byebye: 67 free, open-source alternatives to paid AI tools."></a><br>
   <a href="https://github.com/seeconever/skyfray"><img src="assets/tile-skyfray.svg" width="33.33%" alt="SKYFRAY: a free browser battle royale with building."></a><a href="https://github.com/seeconever/ryu"><img src="assets/tile-ryu.svg" width="33.33%" alt="RYŪ: a 76-second anime short rendered by code."></a><a href="https://github.com/seeconever/hayate"><img src="assets/tile-hayate.svg" width="33.33%" alt="HAYATE: a 58-second anime short rendered by code."></a><br>
